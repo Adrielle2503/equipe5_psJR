@@ -1,4 +1,4 @@
-import React from 'react';
+
 import DataVisualizer from './components/DataVisualizer';
 import './App.css';
 
