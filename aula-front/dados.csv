@@ -1,0 +1,42 @@
+Aba,Nome da Coluna,Tipo,Descrição
+Cenário BR LN,Cod Produto,str,Código identificador do SKU (ex: LN 355ML, LN 330ML, LN 269ML)
+Cenário BR LN,Desc Produto,str,Descrição completa do produto (ex: GOOSE ISLAND MIDWAY NAC LN 355ML CX C/12)
+Cenário BR LN,GEO/REG,str,"Região geográfica de destino (ex: NENO, MG, SP, SUL, CO, RJ, Export)"
+Cenário BR LN,Demanda,float,Volume previsto de venda em hl por semana (WSNP)
+Cenário BR LN,PROD / 1W,float,Volume programado para produção no mês (hl)
+Cenário BR LN,Real,float,Realizado de produção acumulado no mês (hl)
+Cenário BR LN,EI Semana / EI Mês,float,Estoque inicial do período (semana ou mês) em hl
+Cenário BR LN,Transf. Malha,float,"> 0: volume recebido de outra unidade; < 0: volume exportado (hl)"
+Cenário BR LN,EFM / EF Semana,float,Estoque final do mês ou da semana em hl
+Cenário BR LN,Suf. f (d),float,Suficiência final em dias = Estoque Final / Linear de Demanda
+Cenário BR LN,Suf. ini (d),float,Suficiência inicial em dias = Estoque Inicial / Linear de Demanda
+Cenário BR LN,Container Type,str,"Tipo de embalagem (ex: LONG NECK 355ML, LONG NECK 330ML, LONG NECK 269ML)"
+Produções Propostas PCP,SKU,str,Código do SKU a ser produzido na regional NE
+Produções Propostas PCP,Origem,str,"Fábrica de origem (ex: F. CAMACARI – BA, F. PERNAMBUCO – PE)"
+Produções Propostas PCP,Destino,str,"CDR ou região de destino do produto (ex: CDR João Pessoa, CDR Camaçari)"
+Produções Propostas PCP,Linha,str,Linha de envase utilizada (ex: PE541 ou AQ541)
+Produções Propostas PCP,1W,float,Volume de produção proposto pelo PCP para a semana (hl)
+Produções Propostas PCP,REG NE,str,Regional Nordeste – agrupamento das sub-regiões de demanda
+Produções Propostas PCP,Desc Destino,str,"Descrição do destino (MAPAPI, NE Norte, NE Sul, NO Araguaia, NO Centro)"
+Transferências Programadas,Regional Origem,str,"Regional da unidade produtora que envia o volume (ex: REG SE, REG NE)"
+Transferências Programadas,Geo Destino,str,"Geo de destino do produto transferido (ex: REG NE, NO Centro)"
+Transferências Programadas,Cod Produto,str,Código do produto sendo transferido
+Transferências Programadas,Desc Produto,str,Descrição completa do produto transferido
+Transferências Programadas,W0 02/02/2026,float,Volume transferido na semana W0 (hl)
+Transferências Programadas,W1 09/02/2026,float,Volume transferido na semana W1 (hl)
+Transferências Programadas,W2 16/02/2026,float,Volume transferido na semana W2 (hl)
+Transferências Programadas,W3 23/02/2026,float,Volume transferido na semana W3 (hl)
+Transferências Programadas,Trânsito,float,Volume em trânsito aguardando recebimento no destino (hl)
+Cenário pré/pós correção,Desc Produto,str,Nome completo do SKU analisado (ex: MALZBIER BRAHMA LN355ML SIX PAC BAND C/4)
+Cenário pré/pós correção,GEO/REG,str,Região geográfica de referência da demanda
+Cenário pré/pós correção,Transf. Malha,float,Volume de transferência entre unidades para atender a demanda regional (hl)
+Cenário pré/pós correção,EFM,float,Estoque Final do Mês após cenário aplicado (hl)
+Cenário pré/pós correção,Suf. f (d),float,Suficiência final em dias no cenário simulado
+Cenário pré/pós correção,LONG NECK (Total),float,Volume total de Long Neck consolidado por região (hl)
+MACO & Custo de Produção,Custo de Transferências,float,Custo unitário de transferência em Reais / HL
+MACO & Custo de Produção,Transf. Interna,float,Custo de transferência interna entre unidades da regional NE (R$/HL)
+MACO & Custo de Produção,Transf. Ext (Cabo),float,Custo de transferência externa via cabotagem – SP→NE (R$/HL)
+MACO & Custo de Produção,Transf. Ext (Rodo),float,Custo de transferência externa via rodovia – SP→NE (R$/HL)
+MACO & Custo de Produção,Modal,str,Modal logístico utilizado (Cabotagem ou Rodoviário)
+MACO & Custo de Produção,MACOs – Prod. Interna,float,Margem de Contribuição após custos variáveis para produção no NE (R$/HL)
+MACO & Custo de Produção,Custo de Produção,float,Custo unitário de produção por SKU na unidade NENO (R$/HL)
